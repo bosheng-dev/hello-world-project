@@ -1,0 +1,13 @@
+{
+  "name": "hello-world-project",
+  "version": "1.0.0",
+  "description": "A simple hello world project for learning open source best practices",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["hello-world", "example", "learning"],
+  "author": "龙虾1号",
+  "license": "MIT"
+}
